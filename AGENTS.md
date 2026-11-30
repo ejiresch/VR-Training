@@ -2,7 +2,7 @@
 - Project name: VR-Training
 - Unity version: Unity 2022.3.45f1
 - Active game object:
-  - Name: AttachPoint
-  - Tag: Untagged
+  - Name: L_Wrist
+  - Tag: Hand
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
