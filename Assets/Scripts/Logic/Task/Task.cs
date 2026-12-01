@@ -179,6 +179,7 @@ public abstract class Task : MonoBehaviour
     ///<returns></returns>
     public GameObject FindToolAsChild(string prefabName, GameObject currentGameObject)
     {
+        Debug.Log(currentGameObject.name);
         foreach (Transform child in currentGameObject.transform)
         {
             if (currentGameObject.name == prefabName)
