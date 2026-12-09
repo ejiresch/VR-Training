@@ -800,6 +800,8 @@ MonoBehaviour:
   preview: {fileID: 0}
   anchorPoints:
   - {fileID: 6446642697175066524}
+  - {fileID: 6446642697175066524}
+  - {fileID: 6446642697175066524}
 --- !u!114 &3371939120702375487
 MonoBehaviour:
   m_ObjectHideFlags: 0
