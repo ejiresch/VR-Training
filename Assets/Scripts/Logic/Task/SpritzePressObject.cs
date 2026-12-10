@@ -38,7 +38,7 @@ public class SpritzePressObject : PressObject, ResetInterface
             toggleReference.action.started -= Toggle;
     }
 
-    private void Toggle(InputAction.CallbackContext context)
+    public void Toggle(InputAction.CallbackContext context)
     {
         if (GetIsGrabbed())
         {
