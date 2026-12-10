@@ -259,7 +259,7 @@ GameObject:
   - component: {fileID: -2657410557858912263}
   - component: {fileID: 4622028769298027061}
   m_Layer: 0
-  m_Name: Compresse
+  m_Name: CompresseDry
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

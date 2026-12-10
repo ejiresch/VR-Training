@@ -55,5 +55,5 @@ MonoBehaviour:
   showControllerBelegung: 0
   touchObject: {fileID: 8224948884925101722, guid: b402d7e57ab57254f95e480e9c1b4a3b,
     type: 3}
-  touchTarget: {fileID: 7514032580759661692, guid: 9e8553f41cf98dc438f964b2a98e319e,
+  touchTarget: {fileID: 7514032580759661692, guid: 5f412577284077147b1cfd0c4520b2f3,
     type: 3}
