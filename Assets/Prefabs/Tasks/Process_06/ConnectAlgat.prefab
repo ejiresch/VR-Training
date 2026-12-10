@@ -50,10 +50,10 @@ MonoBehaviour:
   warningMessage_BeideHaende: 0
   warningMessage_KanueleFesthalten: 0
   resetToolOnCompletion: 0
-  objectHighlight: {fileID: 0}
+  objectHighlight: {fileID: 2100000, guid: 7757758ff76c78242966eadf4bffa21c, type: 2}
   stencilMask: {fileID: 0}
   showControllerBelegung: 0
-  connector: {fileID: 919132149155446097, guid: 8dd47808705fb40b09011a1864bc2cf7,
+  connector: {fileID: 6117283350620791866, guid: be0707d502ba38845b74a9ed10d3cdb5,
     type: 3}
   connectible: {fileID: 1803771158805620160, guid: 2f89d17c87c328c4b8c1534c66fc124a,
     type: 3}

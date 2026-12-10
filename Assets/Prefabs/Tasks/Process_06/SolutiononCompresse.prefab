@@ -50,7 +50,7 @@ MonoBehaviour:
   warningMessage_BeideHaende: 0
   warningMessage_KanueleFesthalten: 0
   resetToolOnCompletion: 0
-  objectHighlight: {fileID: 0}
+  objectHighlight: {fileID: 2100000, guid: 7757758ff76c78242966eadf4bffa21c, type: 2}
   stencilMask: {fileID: 0}
   showControllerBelegung: 0
   touchObject: {fileID: 8224948884925101722, guid: b402d7e57ab57254f95e480e9c1b4a3b,

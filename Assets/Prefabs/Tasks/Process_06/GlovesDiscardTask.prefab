@@ -9,11 +9,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 286347593575785693}
-  - component: {fileID: 1982239221481180744}
-  - component: {fileID: 7122129334581135404}
-  - component: {fileID: 8877514982394399921}
+  - component: {fileID: -938301614241708091}
+  - component: {fileID: 6935260793914634448}
   m_Layer: 0
-  m_Name: TakeObjectWithCanvas
+  m_Name: GlovesDiscardTask
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -34,7 +33,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1982239221481180744
+--- !u!114 &-938301614241708091
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -43,66 +42,21 @@ MonoBehaviour:
   m_GameObject: {fileID: 9182968463707594753}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f20b60693c42e974e95c3f2dddb6b8bb, type: 3}
+  m_Script: {fileID: 11500000, guid: 2ad244942c1d9ec419b53eb6e52545a0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tName: nimm die Spritze in die Hand
-  description: nimm die Spritze in die Hand
+  tName: 
+  description: Wechsle die Handschuhe
   spawnedTools: []
   warningMessage_BeideHaende: 0
   warningMessage_KanueleFesthalten: 0
   resetToolOnCompletion: 0
   objectHighlight: {fileID: 2100000, guid: 7757758ff76c78242966eadf4bffa21c, type: 2}
   stencilMask: {fileID: 2100000, guid: db5414ddc52fec24f85290609b9db803, type: 2}
-  showControllerBelegung: 2
-  grabObject: {fileID: 25342028895097354, guid: b3971484ff98fa24e848c124755ef131,
+  showControllerBelegung: 0
+  touchTarget: {fileID: 3133612690540729634, guid: 43a95729d5411f44ba001b94de76b21f,
     type: 3}
-  values: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-  text: nimm den Stoessel mit der "Greifen-Taste"
-  fontSize: 24
-  controllerBelegungSize: 0.5
-  cam: {fileID: 0}
---- !u!114 &7122129334581135404
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9182968463707594753}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56eb0353ae6e5124bb35b17aff880f16, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_StringReference:
-    m_TableReference:
-      m_TableCollectionName: GUID:e8c34a9771ffdd947922cbc11556854f
-    m_TableEntryReference:
-      m_KeyId: 526620183101440
-      m_Key: 
-    m_FallbackState: 0
-    m_WaitForCompletion: 0
-    m_LocalVariables: []
-  m_FormatArguments: []
-  m_UpdateString:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1982239221481180744}
-        m_TargetAssemblyTypeName: GrabTaskWithCanvas, Assembly-CSharp
-        m_MethodName: setText
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-  references:
-    version: 2
-    RefIds: []
---- !u!114 &8877514982394399921
+--- !u!114 &6935260793914634448
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -118,7 +72,7 @@ MonoBehaviour:
     m_TableReference:
       m_TableCollectionName: GUID:2376c0e470de1584a9e2543373e4b2b5
     m_TableEntryReference:
-      m_KeyId: 1570493300736
+      m_KeyId: 41403500593152
       m_Key: 
     m_FallbackState: 0
     m_WaitForCompletion: 0
@@ -127,7 +81,7 @@ MonoBehaviour:
   m_UpdateString:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1982239221481180744}
+      - m_Target: {fileID: -938301614241708091}
         m_TargetAssemblyTypeName: Task, Assembly-CSharp
         m_MethodName: setDescription
         m_Mode: 0

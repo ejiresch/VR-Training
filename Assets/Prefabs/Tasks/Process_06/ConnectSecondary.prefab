@@ -44,14 +44,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d6476568b40475a4a84f4e08225cf24e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  tName: 
-  description: 
+  tName: "Gib den Sekund\xE4rverband auf die wunde"
+  description: "Gib den Sekund\xE4rverband auf die wunde"
   spawnedTools: []
   warningMessage_BeideHaende: 0
   warningMessage_KanueleFesthalten: 0
   resetToolOnCompletion: 0
-  objectHighlight: {fileID: 0}
+  objectHighlight: {fileID: 2100000, guid: 7757758ff76c78242966eadf4bffa21c, type: 2}
   stencilMask: {fileID: 0}
   showControllerBelegung: 0
-  connector: {fileID: 0}
+  connector: {fileID: 6117283350620791866, guid: be0707d502ba38845b74a9ed10d3cdb5,
+    type: 3}
   connectible: {fileID: 0}
