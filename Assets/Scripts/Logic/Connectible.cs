@@ -29,6 +29,15 @@ public class Connectible : InteractableObject
     public override void SetIsGrabbed(bool isg)
     {
         base.SetIsGrabbed(isg);
+
+        // If the object is already connected and gets grabbed,
+        // disconnect it from the ConnectorObject.
+        if (connected && isg)
+        {
+            connector.Disconnect();
+            return;
+        }
+
         if (connector != null)
         {
             if (isg)
@@ -41,6 +50,7 @@ public class Connectible : InteractableObject
             else
             {
                 numGrabbed--;
+
                 if (numGrabbed == 0)
                 {
                     StopCoroutine(CheckDistance());
