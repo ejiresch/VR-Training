@@ -55,4 +55,5 @@ MonoBehaviour:
   showControllerBelegung: 0
   connector: {fileID: 919132149155446097, guid: 8dd47808705fb40b09011a1864bc2cf7,
     type: 3}
-  connectible: {fileID: 0}
+  connectible: {fileID: 1803771158805620160, guid: 2f89d17c87c328c4b8c1534c66fc124a,
+    type: 3}

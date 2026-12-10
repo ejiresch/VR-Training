@@ -11,6 +11,8 @@ public class ProximityActionObject : InteractableObject
     public float distance = 0.1f;
     public bool hasToBeUsed = true;
     private GameObject touchTarget;
+    private Collider ownCollider;
+    private Collider targetCollider;
     private bool inRange = false;
     private Animator anim;
     private bool activated = false;
@@ -19,23 +21,41 @@ public class ProximityActionObject : InteractableObject
         anim = this.GetComponent<Animator>();
     }
     // Setzt das Ziel des TouchObjects
-    void FixedUpdate()
+    private void FixedUpdate()
     {
-        if (touchTarget != null)
+        if (touchTarget == null )
+            return;
+
+        //if (ownCollider == null)
+            //return;
+
+        // Nächste Punkte der beiden Collider bestimmen
+        //Vector3 pointOwn = ownCollider.ClosestPoint(
+        //    touchTarget.transform.position
+        //);
+
+        //Vector3 pointTarget = targetCollider.ClosestPoint(
+        //    transform.position
+        //);
+
+        //float currentDistance = Vector3.Distance(
+        //    pointOwn,
+        //    pointTarget
+        //);
+        float currentDistance = Vector3.Distance(touchTarget.transform.position, transform.position);
+
+        inRange = currentDistance <= distance;
+
+        // Automatische Aktivierung
+        if (inRange && !hasToBeUsed && !activated)
         {
-            inRange = Vector3.Distance(touchTarget.transform.position, this.transform.position) < distance;
-        }
-        if (inRange)
-        {
-            if (!hasToBeUsed)
-            {
-                activated = true;
-                StartCoroutine(EventAnimation());
-                GetComponent<MaterialFetcher>().MaterialChange(gameObject, touchTarget, "liquid");
-                taskfinished = true;
-            }
+            activated = true;
+            StartCoroutine(EventAnimation());
+            //GetComponent<MaterialFetcher>().MaterialChange(gameObject, touchTarget, "liquid");
+            taskfinished = true;
         }
     }
+
     public void SetTouchTarget(GameObject touchTarger) => touchTarget = touchTarger;
     private void Toggle(InputAction.CallbackContext context)
     {
