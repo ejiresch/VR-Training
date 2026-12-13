@@ -72,10 +72,16 @@ public class ConnectionTask : Task
     /// </summary>
     protected override IEnumerator TaskRunActive()
     {
-        // Wartet, bis der Connector den Abschluss der Verbindung meldet.
         while (!connector.GetComponent<ConnectorObject>()
-                         .GetTaskCompletion())
+                 .GetTaskCompletion())
         {
+            if (!connectible.GetComponent<Connectible>().GetIsGrabbed())
+            {
+                connectible.GetComponent<Connectible>().OnDrop();
+            }
+
+            // Wartet, bis der Connector den Abschluss der Verbindung meldet.
+
             // Wartet bis zum nächsten FixedUpdate-Zyklus.
             yield return new WaitForFixedUpdate();
         }

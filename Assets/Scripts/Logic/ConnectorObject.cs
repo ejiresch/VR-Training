@@ -32,8 +32,10 @@ public class ConnectorObject : InteractableObject
         {
             aStore.StoreObj(connectible);
             connectible.GetComponent<Connectible>().ResetOnDropFunc();
-            connectible.GetComponent<Rigidbody>().isKinematic = true;
             // Alle Collider werden deaktiviert abgesehen von Collidern die auf Objekten des Layers "NoColliderOff" sind. 
+
+            StartCoroutine(SnapIntoPlace(connectible.GetComponent<Rigidbody>()));
+
             foreach (Collider collider in connectible.GetComponentsInChildren<Collider>())
             {
                 if (collider.gameObject.layer == LayerMask.NameToLayer("NoColliderOff")) continue;
@@ -47,6 +49,14 @@ public class ConnectorObject : InteractableObject
             this.connectorActive = false;
             DestroyPreview();
         }
+    }
+
+    private IEnumerator SnapIntoPlace (Rigidbody rb)
+    {
+        yield return new WaitForEndOfFrame();
+
+        rb.useGravity = false;
+        rb.isKinematic = true;
     }
     // Verbindet wiederum ein Connectible mit dem ConnectorObject, ohne auf Bedingungen zu achten
     public void ForceConnect(GameObject connectible)
@@ -139,7 +149,8 @@ public class ConnectorObject : InteractableObject
     // Zerstoert das Preview
     public void DestroyPreview()
     {
-        if (preview != null) Destroy(preview);
+        if (preview != null) preview.gameObject.SetActive(false); //Destroy(preview);
+        
     }
     // Holt sich den naechsten Anchorpoint
     public Vector3 GetAnchorPosition()

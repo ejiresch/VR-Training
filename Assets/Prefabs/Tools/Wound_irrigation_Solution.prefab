@@ -150,7 +150,6 @@ GameObject:
   - component: {fileID: 7621640074389726401}
   - component: {fileID: 9054763932024917945}
   - component: {fileID: 4135137413277357132}
-  - component: {fileID: -2408723391286711096}
   - component: {fileID: 6111964858333270934}
   - component: {fileID: -1745121633468477437}
   - component: {fileID: 1080442004553921647}
@@ -276,19 +275,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   spawnPoint: {fileID: 0}
---- !u!114 &-2408723391286711096
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8224948884925101722}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 178b81e4f73788c4d891f3512fd1c661, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  isGrabbed: 0
 --- !u!114 &6111964858333270934
 MonoBehaviour:
   m_ObjectHideFlags: 0

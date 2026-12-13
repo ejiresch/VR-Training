@@ -8,7 +8,7 @@ using UnityEngine.InputSystem;
 public class ProximityActionObject : InteractableObject
 {
     public InputActionReference toggleReference = null;
-    public float distance = 0.1f;
+    public float distance = 0.2f;
     public bool hasToBeUsed = true;
     private GameObject touchTarget;
     private Collider ownCollider;

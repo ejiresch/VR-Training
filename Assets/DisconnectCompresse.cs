@@ -4,95 +4,89 @@ using System.Collections;
 using UnityEngine;
 
 /// <summary>
-/// This class manages a task for disconnecting an existing compressor connection.
+/// Diese Task ist für das Trennen einer bestehenden Verbindung
+/// zwischen einem ConnectorObject und einem Connectible-Objekt zuständig.
 ///
-/// The user disconnects the Connectible object by grabbing it
-/// and pulling it away from the ConnectorObject.
-///
-/// Once the disconnection has been completed, a sound is played
-/// and the task is terminated.
-///
-/// This class inherits from the base class Task.
+/// Die Task wartet, bis das verbundene Objekt gegriffen und
+/// dadurch erfolgreich vom Connector getrennt wurde.
 /// </summary>
-public class DisconnectCompresse : Task
+public class DisconnectCompresse: Task
 {
-    /// <summary>
-    /// The ConnectorObject from which the connection should be disconnected.
-    /// </summary>
     public GameObject connector;
-
-    /// <summary>
-    /// The Connectible object that the user needs to disconnect.
-    /// </summary>
     public GameObject connectible;
 
     /// <summary>
-    /// Initializes the disconnection task.
-    ///
-    /// The Connector and Connectible objects are searched for
-    /// in the available tool collection and assigned to each other.
+    /// Initialisiert die DisconnectTask und sucht
+    /// die benötigten Objekte.
     /// </summary>
     public override void StartTask()
     {
-        // Initializes the parent Task class.
         base.StartTask();
 
-        // Searches for the connector in the available tool collection.
         connector = base.FindTool(connector.name);
-
-        // Searches for the Connectible object.
         connectible = base.FindTool(connectible.name);
 
-        // Checks whether both objects were found.
-        if (connector != null && connectible != null)
+        if (connector == null || connectible == null)
         {
-            // Assigns the connector to the Connectible object.
-            connectible.GetComponent<Connectible>()
-                .SetConnector(connector.GetComponent<ConnectorObject>());
+            Debug.LogError("DisconnectTask: Connector oder Connectible nicht gefunden!");
+            return;
         }
-        else
+
+        // Prüfen, ob die benötigten Komponenten vorhanden sind.
+        if (connector.GetComponent<ConnectorObject>() == null ||
+            connectible.GetComponent<Connectible>() == null)
         {
-            Debug.LogError("Connector or Connectible could not be found!");
+            Debug.LogError("DisconnectTask: Benötigte Komponenten fehlen!");
+            return;
         }
     }
 
     /// <summary>
-    /// Resets the completion status of the connector.
-    ///
-    /// This allows the task to be executed again.
+    /// Setzt den Abschlussstatus des Connectors zurück,
+    /// damit die Task erneut ausgeführt werden kann.
     /// </summary>
     protected override void CompReset()
     {
-        // Resets the connector's completion status.
-        connector.GetComponent<ConnectorObject>()
-            .SetTaskFinished(false);
+        if (connector != null)
+        {
+            connector.GetComponent<ConnectorObject>()
+                .SetTaskFinished(false);
+        }
     }
 
     /// <summary>
-    /// Monitors the disconnection process.
-    ///
-    /// Waits until the user grabs the Connectible object
-    /// and successfully disconnects it from the ConnectorObject.
-    /// Once the disconnection is completed, a sound is played
-    /// and the task is terminated.
+    /// Wartet, bis die Verbindung erfolgreich getrennt wurde.
+    /// Anschließend wird die Task beendet.
     /// </summary>
-    /// <returns>
-    /// A coroutine that monitors the disconnection process.
-    /// </returns>
     protected override IEnumerator TaskRunActive()
     {
-        // Waits until the connector reports that the object was disconnected.
         while (!connector.GetComponent<ConnectorObject>()
-                         .GetTaskCompletion())
+                 .GetTaskCompletion())
         {
+            if (!connectible.GetComponent<Connectible>().GetIsGrabbed())
+            {
+                connectible.GetComponent<Connectible>().OnDrop();
+            }
+
+            // Wartet, bis der Connector den Abschluss der Verbindung meldet.
+
+            // Wartet bis zum nächsten FixedUpdate-Zyklus.
             yield return new WaitForFixedUpdate();
         }
 
-        // Plays the completion sound.
+        // Spielt den Sound "Plop" ab, sobald die Verbindung abgeschlossen ist.
         FindObjectOfType<SoundManager>()
             .ManageSound("Plop", true, 1f);
 
-        // Ends the current task.
+        // Beendet die aktuelle Task.
         EndTask();
+
+        // Prüft, ob die Jump-Taste gedrückt wurde.
+        if (Input.GetButtonDown("Jump"))
+        {
+            // Setzt den Connector auf abgeschlossen.
+            connector.GetComponent<ConnectorObject>()
+                .SetTaskFinished(true);
+        }
     }
 }
