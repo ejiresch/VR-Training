@@ -743,6 +743,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
+      propertyPath: pid
+      value: 05
+      objectReference: {fileID: 0}
+    - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
+        type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4991433274349570000}
@@ -4528,6 +4533,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
+      propertyPath: pid
+      value: 04
+      objectReference: {fileID: 0}
+    - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
+        type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4991433274349570000}
@@ -4621,6 +4631,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
+      propertyPath: pid
+      value: 01
+      objectReference: {fileID: 0}
+    - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
+        type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4991433274349570000}
@@ -4637,7 +4652,7 @@ PrefabInstance:
     - target: {fileID: 2641297477271520391, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.486
+      value: 0.48600006
       objectReference: {fileID: 0}
     - target: {fileID: 2641297477271520391, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
@@ -6492,6 +6507,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
+      propertyPath: pid
+      value: 03
+      objectReference: {fileID: 0}
+    - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
+        type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4991433274349570000}
@@ -6503,12 +6523,12 @@ PrefabInstance:
     - target: {fileID: 2641297477271520391, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.481
+      value: 0.48099995
       objectReference: {fileID: 0}
     - target: {fileID: 2641297477271520391, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.163
+      value: 0.16299999
       objectReference: {fileID: 0}
     - target: {fileID: 2641297477271520391, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
@@ -7330,15 +7350,15 @@ Transform:
   m_GameObject: {fileID: 1241506926}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.265, y: 1.067, z: -0.048}
+  m_LocalPosition: {x: 2.265, y: 1.375, z: -0.048}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 235657113}
   - {fileID: 688256688}
-  - {fileID: 727378505}
-  - {fileID: 1672684458}
   - {fileID: 1027064696}
+  - {fileID: 1672684458}
+  - {fileID: 727378505}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1242938118
@@ -7360,7 +7380,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1242938119
 RectTransform:
   m_ObjectHideFlags: 0
@@ -10741,6 +10761,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
         type: 3}
+      propertyPath: pid
+      value: 02
+      objectReference: {fileID: 0}
+    - target: {fileID: 886575141719050833, guid: 6a5e1e17d2077c64dae6206c7d08658a,
+        type: 3}
       propertyPath: OnPress.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4991433274349570000}
@@ -10891,6 +10916,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Tracheostoma_Extraction_Process_Button
       objectReference: {fileID: 0}
+    - target: {fileID: 1919296408374491060, guid: db14cc08211f6874496ffcb573e622ac,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1919296408374491061, guid: db14cc08211f6874496ffcb573e622ac,
         type: 3}
       propertyPath: m_SizeDelta.x
@@ -11026,6 +11056,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Probe_Nutrients_Process_Button
       objectReference: {fileID: 0}
+    - target: {fileID: 2766923753236450731, guid: db14cc08211f6874496ffcb573e622ac,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3308848926602673899, guid: db14cc08211f6874496ffcb573e622ac,
         type: 3}
       propertyPath: m_SizeDelta.x
@@ -11158,6 +11193,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Probe_Medicine_Process_Button
       objectReference: {fileID: 0}
+    - target: {fileID: 4090730807880326335, guid: db14cc08211f6874496ffcb573e622ac,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4104654540460631271, guid: db14cc08211f6874496ffcb573e622ac,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -11257,6 +11297,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Tracheostoma_Insert_Process_Button
+      objectReference: {fileID: 0}
+    - target: {fileID: 6880384402975382816, guid: db14cc08211f6874496ffcb573e622ac,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6910659227706002828, guid: db14cc08211f6874496ffcb573e622ac,
         type: 3}

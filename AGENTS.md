@@ -2,7 +2,7 @@
 - Project name: VR-Training
 - Unity version: Unity 2022.3.45f1
 - Active game object:
-  - Name: Text
+  - Name: Tutorial_Start_Button
   - Tag: Untagged
-  - Layer: Default
+  - Layer: UI
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
