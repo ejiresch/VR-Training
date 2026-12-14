@@ -828,7 +828,7 @@ MonoBehaviour:
   isGrabbed: 1
   hasToBeGrabbed: 1
   connectorActive: 0
-  preview: {fileID: 7514032580759661692, guid: 5f412577284077147b1cfd0c4520b2f3, type: 3}
+  preview: {fileID: 0}
   anchorPoints:
   - {fileID: 6446642697175066524}
   - {fileID: 4936827244981675759}

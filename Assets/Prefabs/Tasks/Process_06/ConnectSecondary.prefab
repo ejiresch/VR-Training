@@ -53,6 +53,6 @@ MonoBehaviour:
   objectHighlight: {fileID: 2100000, guid: 7757758ff76c78242966eadf4bffa21c, type: 2}
   stencilMask: {fileID: 0}
   showControllerBelegung: 0
-  connector: {fileID: 6117283350620791866, guid: be0707d502ba38845b74a9ed10d3cdb5,
+  connector: {fileID: 6117283350620791866, guid: 1a6a918b6c28da143bfcf91b762abdce,
     type: 3}
   connectible: {fileID: 0}

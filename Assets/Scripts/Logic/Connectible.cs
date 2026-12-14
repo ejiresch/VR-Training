@@ -64,7 +64,7 @@ public class Connectible : InteractableObject
     {
         this.connector = connector;
         if(connector != null) this.SetGrabbable(true);
-        if ((GetIsGrabbed()) && connector != null)
+        if ( connector != null)
         {
             connector.StartPreview(this.gameObject);
             StartCoroutine(CheckDistance());
