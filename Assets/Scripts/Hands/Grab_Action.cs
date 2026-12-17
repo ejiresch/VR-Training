@@ -1,6 +1,7 @@
+using System;
 using UnityEngine;
-using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.InputSystem;
+using UnityEngine.XR.Interaction.Toolkit;
 
 public class Grab_Action : MonoBehaviour
 {
@@ -9,6 +10,9 @@ public class Grab_Action : MonoBehaviour
 
     private XRGrabInteractable grabbedObject;
 
+    public InputActionReference clip = null;
+    public InputActionReference spritze = null;
+    public InputActionReference manomenter = null;
 
     public void Start()
     {
@@ -59,16 +63,7 @@ public class Grab_Action : MonoBehaviour
     public void Interact_Start()
     {
         Debug.Log("Start Interact");
-        if (grabbedObject != null)
-        {
-            var spritze = grabbedObject.GetComponent<SpritzePressObject>();
-            if (spritze != null)
-            {
-                InputAction.CallbackContext context = new InputAction.CallbackContext();
-                spritze.Toggle(context);
-                Debug.Log("Togggled");
-            }
-        }
+        clip.action.performed?.Invoke(new InputAction.CallbackContext());
     }
 
     public void Interact_End()
